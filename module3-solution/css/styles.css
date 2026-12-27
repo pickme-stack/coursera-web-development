@@ -1,0 +1,88 @@
+body {
+  color: #202020;
+}
+
+.site-nav.navbar {
+  margin-bottom: 0;
+  border: 0;
+  border-bottom: 2px solid #343434;
+  border-radius: 0;
+  background-color: #a5a5a5;
+}
+
+.site-nav.navbar-default .navbar-brand {
+  height: 64px;
+  padding: 20px 18px;
+  color: #171717;
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 24px;
+}
+
+.site-nav.navbar-default .navbar-toggle {
+  margin-top: 12px;
+  margin-bottom: 12px;
+  padding: 10px;
+  border-color: #343434;
+}
+
+.site-nav.navbar-default .navbar-toggle .icon-bar {
+  background-color: #343434;
+}
+
+.site-nav.navbar-default .navbar-toggle:focus-visible,
+.site-nav.navbar-default .navbar-brand:focus-visible {
+  outline: 2px solid #111;
+  outline-offset: 2px;
+}
+
+.site-nav.navbar-default .navbar-collapse {
+  padding: 0;
+  border-top: 1px solid #343434;
+  box-shadow: none;
+  background-color: #f3f3f3;
+}
+
+.site-nav .navbar-nav {
+  margin: 0;
+}
+
+.site-nav .navbar-nav > li {
+  padding: 8px 12px;
+  font-size: 16px;
+}
+
+.site-nav .navbar-nav > li + li {
+  border-top: 1px solid #777;
+}
+
+.menu-content {
+  padding-bottom: 24px;
+}
+
+.menu-content h1 {
+  margin: 22px 0 28px;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.menu-section {
+  min-height: 1000px;
+  min-height: max(1000px, 100vh);
+  padding: 12px 20px 24px;
+  background-color: #b3b3b3;
+  font-size: 16px;
+}
+
+.menu-section h2 {
+  margin: 0 0 12px;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+@media (max-width: 767px) {
+  .menu-content {
+    padding-right: 8%;
+    padding-left: 8%;
+  }
+}
